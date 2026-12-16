@@ -1,4 +1,4 @@
-<p align="center"><a href="https://architechdesign.in/"><img src="https://github.com/architech97.png" alt="ArchiTECH Design" width="172"></a><br><a href="https://architechdesign.in/">architechdesign.in</a></p>
+<p align="center"><a href="https://architechdesign.in/"><img src=".github/architech-brand/architech-blueprint.png" alt="ArchiTECH Design" width="172"></a><br><a href="https://architechdesign.in/">architechdesign.in</a></p>
 
 # ArchiTECH Engineering Workflow
 
