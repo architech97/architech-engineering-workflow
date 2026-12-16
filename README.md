@@ -4,6 +4,25 @@
 
 **Prove the bug. Fix the cause. Verify the outcome.**
 
+<!-- architech-docs-motion:v1 -->
+<p align="center"><img src=".github/architech-brand/readme-motion.svg" width="840" alt="Prove the fix. Reproduce first, patch narrowly, verify the outcome. Reproduce, Fix, Verify."></p>
+
+Reproduce first, patch narrowly, verify the outcome.
+
+<details>
+<summary><b>Explore this project</b></summary>
+
+**Reproduce → Fix → Verify**
+
+- [Quick start](#quick-start)
+- [Choose a mode](#choose-a-mode)
+- [Install by agent](#install-by-agent)
+- [Read the skill](SKILL.md)
+- [Try an acceptance case](references/evaluations.md)
+
+</details>
+<!-- /architech-docs-motion:v1 -->
+
 A portable [Agent Skill](https://agentskills.io/specification) for Codex, Claude Code, Cursor, Antigravity, OpenCode, and other coding agents. Use one workflow when you change agents without giving up your tests, evidence, or approval boundaries.
 
 [Start here](#quick-start) · [Choose a mode](#choose-a-mode) · [Install by agent](#install-by-agent) · [Try the examples](references/evaluations.md)
