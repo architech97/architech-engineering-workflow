@@ -51,6 +51,10 @@ The evidence trail: **failing check → trigger, mechanism, evidence → smalles
 
 Plan-only and review-only requests stay read-only. An authorized fix does not pause just because it includes a plan. If the real entry point cannot be tested, the agent reports the gap rather than presenting a mock or a build as proof.
 
+## Independent review and spec checkpoints
+
+For complex changes, use a fresh-context reviewer when available, track acceptance criteria across implementation phases, and compare the actual diff to the approved design before handoff. [Read the optional workflow](SKILL.md#optional-independent-review-and-spec-checkpoints). Google ecosystem integrations remain optional, with no auto-install or new permissions.
+
 ## Install by agent
 
 For automatic discovery, copy this folder as `architech-engineering-workflow` into a supported project skill directory. Keep `SKILL.md` and `references/` together. If the skill does not appear, start a fresh session and check your agent’s docs.
